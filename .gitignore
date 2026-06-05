@@ -16,3 +16,8 @@ __pycache__/
 # IDE settings
 .vscode/
 .idea/
+
+#docs
+test_boilerplate.txt
+test_nda.txt
+test_vendor.txt
