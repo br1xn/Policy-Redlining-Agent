@@ -18,7 +18,8 @@ load_dotenv()
 gemini_model = ChatGoogleGenerativeAI(
     model="gemini-2.0-flash",
     google_api_key=os.getenv("GEMINI_API_KEY"),
-    temperature=0.0
+    temperature=0.0,
+    max_retries=0
 )
 
 # High TPM resilience from image_8a8206.png
